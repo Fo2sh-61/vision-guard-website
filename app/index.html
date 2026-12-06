@@ -23,11 +23,19 @@
       href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <!-- The start-up intro's dark, painted before any script runs, so the
-         phone's start screen, this page and the intro are one unbroken
-         background. app/intro.ts removes it the moment it takes over. -->
+    <!-- The start-up intro's background, painted before the app's script
+         loads, so the start screen, this page and the intro are one unbroken
+         background - light if this device was left in light mode (the same
+         'vg.dark' the app keeps). app/intro.ts removes it when it takes over. -->
     <style id="vg-pre">html,body{background:#0a1311}</style>
-    <script type="module" crossorigin src="/app/assets/index-D-pQ5UTL.js"></script>
+    <script>
+      try {
+        var d = localStorage.getItem('vg.dark');
+        if (d === '0' || (d === null && !matchMedia('(prefers-color-scheme: dark)').matches))
+          document.getElementById('vg-pre').textContent = 'html,body{background:#eef3ef}';
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/app/assets/index-g4K0EURT.js"></script>
     <link rel="stylesheet" crossorigin href="/app/assets/index-DKfyWU7T.css">
   </head>
   <body>
