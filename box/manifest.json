@@ -2,12 +2,12 @@
  "files": {
   "apple-touch-icon.png": "0751b005df56f72fc60a7e056a196ccc8389d317bea2169acc1cb5212b4d4fc6",
   "assets/index-3IP-gQcZ.css": "7485927cb0253fb8a927fb81fa17cc11e020363adf40a4f138f11a84747cc807",
-  "assets/index-Cd_nxDn3.js": "a07a131e03549f7224fb8c22c63f6859fe8708262e523b64e1adb710c039f74a",
+  "assets/index-TBx5J3CE.js": "4ea7fe3680dbcd3bad91f8bcd6471628a8cf0b879d84321cec4b1b0f95d1c49a",
   "favicon.ico": "35b8cfc32c8c4d257fe6a5e2e569d2b9ac6383af93794714857a2e8cf5213ec7",
   "icon-192.png": "e135121ae0a740d5e9db01ee3c0a3d0bc489c580d421c4edffb7b5e16a801429",
   "icon-512.png": "0425cfe0f9b6b7f89badfb0e5066a8f51cdac68900d963f259f5a9ff29b3e8ff",
   "icon-maskable-512.png": "fb08314d7d901fad05684cb57f5cfea27bff49dcac8864d03f85b8dede76d74e",
-  "index.html": "9124d200da1499a337d11f5ecc34e605f56af421a834c8554740e890226e2a09",
+  "index.html": "677cdb553ca182bd2b462e5842864a227fa7980579da998b4d20dfd21008c90a",
   "intro/CREDITS.txt": "b0edcc5c5c4c860c74d34c6c06be8a71c6e467b4cb11ae76669236cf63b7912d",
   "intro/vg-intro.mp3": "cd85b10385693063b693738acf32889f22ca600552b122aa07677159120a9077",
   "logo.svg": "42a1c64d0508ede9bd77b9217565a51ee1c56c624a2dd31362c84ea4894e7d5a",
@@ -15,7 +15,7 @@
   "sw.js": "dbf3456020b1314904d434bd9d9969ffdfb2807d24fd8dfa4ad630b814fe6101"
  },
  "kind": "visionguard-console",
- "made": "2026-12-07T08:44:49+00:00",
- "sha": "c6e5e98",
+ "made": "2026-12-07T11:32:57+00:00",
+ "sha": "38e3f73",
  "v": 1
 }
