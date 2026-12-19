@@ -1,13 +1,15 @@
 {
  "files": {
-  "apple-touch-icon.png": "0751b005df56f72fc60a7e056a196ccc8389d317bea2169acc1cb5212b4d4fc6",
-  "assets/index-3IP-gQcZ.css": "7485927cb0253fb8a927fb81fa17cc11e020363adf40a4f138f11a84747cc807",
-  "assets/index-DfYYMMIi.js": "7e4fe43bec824a33f065e1bf7db3f47f1888185da9a6f06ed46af03bc2a36ba4",
-  "favicon.ico": "35b8cfc32c8c4d257fe6a5e2e569d2b9ac6383af93794714857a2e8cf5213ec7",
-  "icon-192.png": "e135121ae0a740d5e9db01ee3c0a3d0bc489c580d421c4edffb7b5e16a801429",
-  "icon-512.png": "0425cfe0f9b6b7f89badfb0e5066a8f51cdac68900d963f259f5a9ff29b3e8ff",
-  "icon-maskable-512.png": "fb08314d7d901fad05684cb57f5cfea27bff49dcac8864d03f85b8dede76d74e",
-  "index.html": "cdc2e836f1d823919584687dbb875fcd0b95c7be192fbde92f6b1d70ff78fa8c",
+  "apple-touch-icon.png": "d7d508d09a1c5a8badb14947c2e02d37d22b54395a0b1b438bb0a3a25c414418",
+  "assets/index-Cb5k4fGo.css": "7f3eb2c4b8b09393ecb760c482774673b0200bfd2a9bf6e830bdd6e6f1ad6d93",
+  "assets/index-CtrHvTfE.js": "2a360946115ee7c3d5632d139e0da863d07795af3f1990eb9ff7ad2eea176aee",
+  "favicon-dark.svg": "d56a545b3d58407eb225e8aaa999b3be5d363bccb4c1202ccd8165ec68681419",
+  "favicon.ico": "4b8e48abb259eb8996b25bdcfd9870468207dd16430a05794fb4202decc8b8a4",
+  "favicon.svg": "a7e4e97a48cd3ecc9187076ca7fc2fa82646cc3cc4e02fef233f3e8e8cc027eb",
+  "icon-192.png": "6c0d1ec8f851ca06364994d90cc6dbc97e6bb51c3da904e7982f7058d56a81d9",
+  "icon-512.png": "dc92abdda197c4ff007dcaec637b46107634bd7dbdd22023e6d2c6ce324bc7e8",
+  "icon-maskable-512.png": "f72242b9619fd00310dbb51db658582a9580d3af497248a53d3f50b9475346fb",
+  "index.html": "cd27e2289cacea1a937d1b38f52887ec88f12bcdd508e70fc3b59ec0b15377d2",
   "intro/CREDITS.txt": "b0edcc5c5c4c860c74d34c6c06be8a71c6e467b4cb11ae76669236cf63b7912d",
   "intro/vg-intro.mp3": "cd85b10385693063b693738acf32889f22ca600552b122aa07677159120a9077",
   "logo.svg": "42a1c64d0508ede9bd77b9217565a51ee1c56c624a2dd31362c84ea4894e7d5a",
@@ -15,7 +17,7 @@
   "sw.js": "dbf3456020b1314904d434bd9d9969ffdfb2807d24fd8dfa4ad630b814fe6101"
  },
  "kind": "visionguard-console",
- "made": "2026-12-08T10:11:02+00:00",
- "sha": "f0a633b",
+ "made": "2026-12-19T16:19:26+00:00",
+ "sha": "4f69707",
  "v": 1
 }
