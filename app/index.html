@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- `viewport-fit=cover` lets the page reach under a phone's rounded
+         corners and home indicator. The bottom tab bar then pads itself back
+         out with `env(safe-area-inset-bottom)`, so the bar sits above the
+         indicator instead of under it. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>VisionGuard</title>
+    <!-- Installable from the browser (spec 020). Served with no-cache, so an
+         installed app picks up an update on its next open. -->
+    <link rel="manifest" href="/app/manifest.webmanifest" />
+    <link rel="icon" href="/app/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/app/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/app/favicon-dark.svg" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/app/icon-192.png" />
+    <link rel="apple-touch-icon" href="/app/apple-touch-icon.png" />
+    <meta name="theme-color" content="#33705b" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- The start-up intro's background, painted before the app's script
+         loads, so the start screen, this page and the intro are one unbroken
+         background - light if this device was left in light mode (the same
+         'vg.dark' the app keeps). app/intro.ts removes it when it takes over. -->
+    <!-- Which mode the page is in, said from the first moment. A phone in
+         dark mode otherwise "auto-darkens" a page that does not say so, which
+         turned the intro's bright loading bar dark. Light mode says "only light", or the
+         phone darkens the light pages instead. ThemeContext keeps it in
+         step when the mode is switched. -->
+    <meta name="color-scheme" content="dark" />
+    <!-- Samsung Internet darkens any page whose CSS has no dark-mode rule of
+         its own, whatever the line above says. VG picks its mode from its
+         own setting, so this rule exists only to tell Samsung that. -->
+    <style>@media (prefers-color-scheme: dark) { :root { --vg-system-dark: 1; } }</style>
+    <style id="vg-pre">html,body{background:#0a1311}</style>
+    <script>
+      try {
+        var d = localStorage.getItem('vg.dark');
+        if (d === '0' || (d === null && !matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.getElementById('vg-pre').textContent = 'html,body{background:#eef3ef}';
+          document.querySelector('meta[name="color-scheme"]').content = 'only light';
+          document.documentElement.style.colorScheme = 'only light';
+        }
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/app/assets/index-CqOvPtBK.js"></script>
+    <link rel="stylesheet" crossorigin href="/app/assets/index-DfA0fOeR.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
