@@ -9,7 +9,7 @@
   "icon-192.png": "6c0d1ec8f851ca06364994d90cc6dbc97e6bb51c3da904e7982f7058d56a81d9",
   "icon-512.png": "dc92abdda197c4ff007dcaec637b46107634bd7dbdd22023e6d2c6ce324bc7e8",
   "icon-maskable-512.png": "f72242b9619fd00310dbb51db658582a9580d3af497248a53d3f50b9475346fb",
-  "index.html": "639e1fda33fad2c98521d49c155cbe8bb6df90e796652a5903bfd70babf43809",
+  "index.html": "b1d82052f7a417865e06cc248afb1d08ff14cf4c35da4fa600545bf6503bd3df",
   "intro/CREDITS.txt": "b0edcc5c5c4c860c74d34c6c06be8a71c6e467b4cb11ae76669236cf63b7912d",
   "intro/vg-intro.mp3": "cd85b10385693063b693738acf32889f22ca600552b122aa07677159120a9077",
   "logo.svg": "42a1c64d0508ede9bd77b9217565a51ee1c56c624a2dd31362c84ea4894e7d5a",
@@ -17,7 +17,7 @@
   "sw.js": "dbf3456020b1314904d434bd9d9969ffdfb2807d24fd8dfa4ad630b814fe6101"
  },
  "kind": "visionguard-console",
- "made": "2026-12-19T19:12:11+00:00",
- "sha": "c66e888",
+ "made": "2026-12-19T19:20:04+00:00",
+ "sha": "d48087a",
  "v": 1
 }
